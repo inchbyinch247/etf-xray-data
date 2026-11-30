@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T22:08:30+00:00",
+  "generatedAt": "2026-11-30T23:31:32+00:00",
   "us": {
     "generatedAt": "2026-11-06T04:05:28+00:00",
     "datasets": [
@@ -10,10 +10,10 @@
     "stockCount": 3727
   },
   "kr": {
-    "generatedAt": "2026-11-23T22:08:30+00:00",
-    "tradeDate": "20261123",
-    "etfCount": 238,
-    "stockCount": 807
+    "generatedAt": "2026-11-30T23:31:32+00:00",
+    "tradeDate": "20261130",
+    "etfCount": 247,
+    "stockCount": 825
   },
   "sources": {
     "usHoldings": "SEC Form N-PORT",
